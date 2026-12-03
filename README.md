@@ -45,6 +45,11 @@ Key Observations
 3. The predictions identified 84 out of 98 actual fraudulent transactions.
 4. The confusion matrix helps examine false positives and missed fraud cases.
 
+Python Notebook
+
+The Google Colab notebook containing the Python code used in this project
+[View Creditcard.ipynb](Creditcard.ipynb)
+
 Dashboard Preview
 
 ![Credit Card Fraud Detection Dashboard](dashboard.png)
